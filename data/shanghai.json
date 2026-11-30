@@ -1,0 +1,1277 @@
+{
+ "id": "shanghai",
+ "title": "Шанхай",
+ "center": [
+  31.2385,
+  121.4805
+ ],
+ "zoom": 14,
+ "points": [
+  {
+   "id": "war-memorial",
+   "title": "Памятник союзникам",
+   "title_zh": "欧战纪念碑旧址",
+   "old_name": "Allied War Memorial",
+   "lat": 31.235033,
+   "lng": 121.487729,
+   "heading": 335,
+   "range": 220,
+   "stand": "Набережная у сигнальной башни в самом начале Бунда, у перекрёстка с Яньань-дунлу. Памятник стоял здесь, у кромки воды; на снимке за ним Бунд уходит на север.",
+   "text": "Памятник жителям Шанхая, погибшим в Первой мировой войне, открыли в 1924 году. За бронзовую крылатую фигуру на вершине его прозвали «Ангелом мира». В годы японской оккупации бронзу сняли, позже разобрали и постамент. Слева на снимке купол банка HSBC.",
+   "old": {
+    "src": "img/shanghai/war-memorial-old.jpg",
+    "thumb": "img/shanghai/war-memorial-t.jpg",
+    "year": "1927",
+    "w": 851,
+    "h": 1400,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_4_-_Shanghai_War_Memorial.jpg"
+   },
+   "now": null
+  },
+  {
+   "id": "asiatic",
+   "title": "Дом Азиатской нефтяной компании",
+   "title_zh": "亚细亚大楼",
+   "old_name": "Asiatic Petroleum Building",
+   "lat": 31.235158,
+   "lng": 121.487533,
+   "heading": 315,
+   "range": 160,
+   "stand": "Сторона набережной у перекрёстка Бунда и Яньань-дунлу, рядом с сигнальной башней. Дом №1 стоит на углу; на снимке справа фасад, обращённый к реке.",
+   "text": "Дом №1 на Бунде построен в 1916 году как доходное здание Макбейна. Главным арендатором стала Asiatic Petroleum, дочерняя компания Royal Dutch Shell, и за домом закрепилось её имя. Из-за номера и размеров шанхайцы называли его «первым домом Бунда».",
+   "old": {
+    "src": "img/shanghai/asiatic-old.jpg",
+    "thumb": "img/shanghai/asiatic-t.jpg",
+    "year": "1927",
+    "w": 1280,
+    "h": 968,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_5_-_Asiatic_Petroleum_Co.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/asiatic-now.jpg",
+    "year": "2016",
+    "credit": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3A20227-Shanghai%2C_Asia_Building.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "shanghai-club",
+   "title": "Шанхайский клуб",
+   "title_zh": "上海总会大楼",
+   "old_name": "Shanghai Club",
+   "lat": 31.23535,
+   "lng": 121.48745,
+   "heading": 300,
+   "range": 160,
+   "stand": "Сторона набережной у перекрёстка с Яньань-дунлу, чуть южнее клуба. Ближняя башенка окажется слева, фасад уходит вправо.",
+   "text": "Британский джентльменский клуб, здание 1910 года. Славился Длинным баром: стойка длиной около 34 метров считалась самой длинной в мире, а место у неё зависело от положения в обществе. После 1949 года здесь были клуб моряков и гостиница «Дунфэн», с 2010 года работает отель Waldorf Astoria.",
+   "old": {
+    "src": "img/shanghai/shanghai-club-old.jpg",
+    "thumb": "img/shanghai/shanghai-club-t.jpg",
+    "year": "1927",
+    "w": 1049,
+    "h": 1400,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_2_-_Shanghai_Club.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/shanghai-club-now.jpg",
+    "year": "2014",
+    "credit": "Livelikerw",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_Club_Front_View.JPG",
+    "aligned": false
+   }
+  },
+  {
+   "id": "kfc1992",
+   "title": "Гостиница «Дунфэн» и KFC",
+   "title_zh": "东风饭店",
+   "old_name": "Shanghai Club",
+   "lat": 31.2353,
+   "lng": 121.48722,
+   "heading": 335,
+   "range": 160,
+   "stand": "Западный тротуар Бунда у дома №1. Смотреть на север вдоль фасадов: ближний дом с колоннами и есть бывший клуб, вдали купол HSBC.",
+   "text": "В бывшем Шанхайском клубе в социалистические годы работала гостиница «Дунфэн». На рубеже 1980-х и 1990-х на первом этаже открылся один из первых в Шанхае ресторанов KFC, его красная вывеска видна на снимке. Машин на Бунде ещё мало.",
+   "old": {
+    "src": "img/shanghai/kfc1992-old.jpg",
+    "thumb": "img/shanghai/kfc1992-t.jpg",
+    "year": "1992",
+    "w": 1280,
+    "h": 853,
+    "credit": "Gary Stevens",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3A1992_Kentucky_Fried_Chicken_at_the_Shanghai_Club%2C_1992_%284209693699%29.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/kfc1992-now.jpg",
+    "year": "2006",
+    "credit": "TIY",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3A%E5%A4%96%E6%BB%A91%E5%8F%B7%E5%92%8C2%E5%8F%B7.JPG",
+    "aligned": false
+   }
+  },
+  {
+   "id": "bund1992",
+   "title": "Бунд перед перестройкой",
+   "title_zh": "外滩",
+   "old_name": "The Bund",
+   "lat": 31.23538,
+   "lng": 121.48712,
+   "heading": 335,
+   "range": 300,
+   "stand": "Перекрёсток Бунда и Яньань-дунлу. Снимок сделан с возвышения, вероятно с пешеходного моста, которого больше нет. Встаньте на тротуаре у дома №1 и смотрите вдоль Бунда на север.",
+   "text": "Начало 1990-х: набережную расширяют, справа стройка, по дороге идут троллейбусы. Слева фасады первых домов Бунда, дальше купол HSBC и башня таможни. Пудун на другом берегу в это время только начинают застраивать.",
+   "old": {
+    "src": "img/shanghai/bund1992-old.jpg",
+    "thumb": "img/shanghai/bund1992-t.jpg",
+    "year": "1992",
+    "w": 1280,
+    "h": 902,
+    "credit": "Gary Stevens",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AThe_Bund%2C_1992_%283776324495%29.jpg"
+   },
+   "now": null
+  },
+  {
+   "id": "bund-north",
+   "title": "Бунд, вид на север",
+   "title_zh": "外滩",
+   "old_name": "The Bund",
+   "lat": 31.23609,
+   "lng": 121.48669,
+   "heading": 340,
+   "range": 300,
+   "stand": "Тротуар перед домом №3 у Гуандун-лу. Снимок сделан с верхнего этажа, поэтому с земли ракурс будет ниже. Смотреть вдоль Бунда на север.",
+   "text": "Вид вдоль Бунда на север в середине 1920-х. В центре купол недавно построенного банка HSBC, вдоль тротуара выстроились автомобили. Башенка у левого края кадра принадлежит одному из первых домов Бунда.",
+   "old": {
+    "src": "img/shanghai/bund-north-old.jpg",
+    "thumb": "img/shanghai/bund-north-t.jpg",
+    "year": "1927",
+    "w": 1097,
+    "h": 1400,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_1_-_Bund_looking_north.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/bund-north-now.jpg",
+    "year": "2015",
+    "credit": "Gary Todd",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_The_Bund_%2822219109059%29.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "customs-1928",
+   "title": "Таможня и банк HSBC",
+   "title_zh": "江海关大楼",
+   "old_name": "Custom House",
+   "lat": 31.236906,
+   "lng": 121.486225,
+   "heading": 345,
+   "range": 220,
+   "stand": "Сторона набережной между Гуандун-лу и Фучжоу-лу, южнее банка. Смотреть на север: слева купол HSBC, правее башня таможни.",
+   "text": "Здание таможни с часовой башней достроили в 1927 году, незадолго до этого снимка. Часы сделаны в Англии по образцу Биг-Бена, иностранцы прозвали их «Биг Цин». Слева купол HSBC; оба здания спроектировало бюро Palmer & Turner.",
+   "old": {
+    "src": "img/shanghai/customs-1928-old.jpg",
+    "thumb": "img/shanghai/customs-1928-t.jpg",
+    "year": "1928",
+    "w": 1280,
+    "h": 1029,
+    "credit": "автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AThe_Bund%2C_1928.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/customs-1928-now.jpg",
+    "year": "2025",
+    "credit": "Suicasmo",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AHSBC_Building%2C_Shanghai_20250501-2.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "hsbc",
+   "title": "Банк HSBC",
+   "title_zh": "汇丰银行大楼",
+   "old_name": "Hongkong and Shanghai Bank",
+   "lat": 31.23735,
+   "lng": 121.486399,
+   "heading": 320,
+   "range": 160,
+   "stand": "Сторона набережной у перекрёстка с Фучжоу-лу, к юго-востоку от здания. Ближний угол слева, купол в центре фасада.",
+   "text": "Построен в 1923 году; тогда его называли самым роскошным зданием от Суэцкого канала до Берингова пролива. С 1955 по 1995 год здесь сидело городское правительство, теперь это Шанхайский банк развития Пудуна. Под куполом сохранились мозаики, десятилетиями скрытые под штукатуркой.",
+   "old": {
+    "src": "img/shanghai/hsbc-old.jpg",
+    "thumb": "img/shanghai/hsbc-t.jpg",
+    "year": "1927",
+    "w": 1280,
+    "h": 957,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_7_-_Hong_Kong_and_Shanghai_Banking_Corporation.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/hsbc-now.jpg",
+    "year": "2025",
+    "credit": "Suicasmo",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AHSBC_Building%2C_Shanghai_20250501-3.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "pudong1996",
+   "title": "Пудун, 1996 год",
+   "title_zh": "陆家嘴",
+   "old_name": "Pootung",
+   "lat": 31.2396,
+   "lng": 121.48625,
+   "heading": 73,
+   "range": 900,
+   "stand": "Прогулочная набережная Бунда напротив таможни, у парапета. Смотреть через реку на телебашню.",
+   "text": "Через шесть лет после начала застройки: «Восточная жемчужина» уже стоит, вокруг первые офисные башни и портовые краны. Почти всё, что видно на том берегу сегодня, построено позже этого снимка.",
+   "old": {
+    "src": "img/shanghai/pudong1996-old.jpg",
+    "thumb": "img/shanghai/pudong1996-t.jpg",
+    "year": "1996",
+    "w": 1280,
+    "h": 787,
+    "credit": "Dan Lundberg",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3A1996_-254-19_Shanghai_view_from_The_Bund_%2840549600463%29.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/pudong1996-now.jpg",
+    "year": "2008",
+    "credit": "Nicholas Hartmann",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3A2008_Shanghai_Pudong_skyline_02.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "russo",
+   "title": "Русско-Китайский банк",
+   "title_zh": "华俄道胜银行大楼",
+   "old_name": "Russo-Chinese Bank",
+   "lat": 31.239692,
+   "lng": 121.486274,
+   "heading": 265,
+   "range": 160,
+   "stand": "Сторона набережной напротив дома №15. Смотреть на запад, прямо на фасад.",
+   "text": "Дом №15 построен в 1902 году для Русско-Китайского банка, через который Россия финансировала в том числе КВЖД. После краха банка в 1926 году здание занял Центральный банк Китая. С 1990-х здесь работает Китайский центр валютной торговли.",
+   "old": {
+    "src": "img/shanghai/russo-old.jpg",
+    "thumb": "img/shanghai/russo-t.jpg",
+    "year": "1994",
+    "w": 1280,
+    "h": 1017,
+    "credit": "Onedesign23",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ARusso_Chinese_Bank.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/russo-now.jpg",
+    "year": "2014",
+    "credit": "Livelikerw",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ARusso-Chinese_Bank_Building%2C_Shanghai.JPG",
+    "aligned": false
+   }
+  },
+  {
+   "id": "ncdn",
+   "title": "Редакция North China Daily News",
+   "title_zh": "字林西报大楼",
+   "old_name": "North China Daily News Building",
+   "lat": 31.240225,
+   "lng": 121.486064,
+   "heading": 265,
+   "range": 160,
+   "stand": "Сторона набережной напротив дома №17. Смотреть на запад; на крыше две башенки.",
+   "text": "Здесь выходила старейшая англоязычная газета Китая, основанная в 1850 году. Здание 1924 года несколько лет было самым высоким на Бунде. Нижние этажи арендовала страховая компания AIA; в 1998 году она вернулась сюда, и дом теперь называется «Юбан».",
+   "old": {
+    "src": "img/shanghai/ncdn-old.jpg",
+    "thumb": "img/shanghai/ncdn-t.jpg",
+    "year": "1927",
+    "w": 948,
+    "h": 1400,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_9_-_North_China_Daily_News_building.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/ncdn-now.jpg",
+    "year": "2013",
+    "credit": "Wanglaw",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3A%E4%B8%8A%E6%B5%B7%E5%A4%96%E6%BB%A9%E4%B8%87%E5%9B%BD%E5%BB%BA%E7%AD%91%E7%BE%A4%E6%A5%BC11.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "palace",
+   "title": "Отель «Палас»",
+   "title_zh": "汇中饭店",
+   "old_name": "Palace Hotel",
+   "lat": 31.241117,
+   "lng": 121.485603,
+   "heading": 225,
+   "range": 160,
+   "stand": "Сторона набережной у перекрёстка Бунда и Нанкин-дунлу, чуть севернее улицы. Смотреть на юго-запад: справа краснокирпичный «Палас», левее банк и башенки редакции.",
+   "text": "Справа отель «Палас» 1908 года на углу Нанкин-роуд; в нём работали одни из первых лифтов в Шанхае. Левее банк Chartered (дом №18) и редакция North China Daily News. Сейчас в «Паласе» арт-отель Swatch Art Peace Hotel.",
+   "old": {
+    "src": "img/shanghai/palace-old.jpg",
+    "thumb": "img/shanghai/palace-t.jpg",
+    "year": "1927",
+    "w": 1280,
+    "h": 786,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_8_-_Palace_Hotel%2C_Chartered_Bank%2C_and_North_China_News_buildings.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/palace-now.jpg",
+    "year": "2024",
+    "credit": "Chainwit.",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3APalace_Hotel_Shanghai_%282023%29_-_IMG_06.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "peace",
+   "title": "Отель «Мир» (дом Сассуна)",
+   "title_zh": "和平饭店",
+   "old_name": "Sassoon House, Cathay Hotel",
+   "lat": 31.24035,
+   "lng": 121.486,
+   "heading": 320,
+   "range": 160,
+   "stand": "Сторона набережной чуть южнее Нанкин-дунлу. Смотреть на северо-запад: зелёная пирамида отеля, справа от неё башня Банка Китая.",
+   "text": "Дом с зелёной медной пирамидой построил в 1929 году Виктор Сассун; верхние этажи занимал отель Cathay, самый модный в довоенном Шанхае. С 1956 года это отель «Мир». Справа башня Банка Китая 1937 года.",
+   "old": {
+    "src": "img/shanghai/peace-old.jpg",
+    "thumb": "img/shanghai/peace-t.jpg",
+    "year": "1995",
+    "w": 1102,
+    "h": 1400,
+    "credit": "Paul Pak-hing Lee",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AThe_Peace_Hotel.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/peace-now.jpg",
+    "year": "2015",
+    "credit": "Ermell",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_Fairmont_Peace_Hotel-20150516-RM-125411.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "pudong1980",
+   "title": "Пудун до небоскрёбов",
+   "title_zh": "浦东",
+   "old_name": "Pootung",
+   "lat": 31.241016,
+   "lng": 121.48618,
+   "heading": 80,
+   "range": 900,
+   "stand": "Прогулочная набережная напротив отеля «Мир». Снимок сделан с крыши отеля, с набережной вид ниже, но направление то же: через реку на восток.",
+   "text": "Осень 1980 года, вид с отеля «Мир» на другой берег Хуанпу: склады, причалы и поля. Застраивать Пудун решили в 1990 году. Телебашня «Восточная жемчужина» появилась в 1994-м, башня «Цзинь Мао» в 1999-м, Шанхайская башня в 2015-м.",
+   "old": {
+    "src": "img/shanghai/pudong1980-old.jpg",
+    "thumb": "img/shanghai/pudong1980-t.jpg",
+    "year": "1980",
+    "w": 1280,
+    "h": 858,
+    "credit": "Szilas",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AView_over_Huangpu_River_from_Peace_Hotel%2C_Autumn_1980.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/pudong1980-now.jpg",
+    "year": "2016",
+    "credit": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3A20045-Shanghai-Pano_%28cropped%29.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "yokohama",
+   "title": "Иокогамский валютный банк",
+   "title_zh": "横滨正金银行大楼",
+   "old_name": "Yokohama Specie Bank",
+   "lat": 31.241133,
+   "lng": 121.48588,
+   "heading": 330,
+   "range": 160,
+   "stand": "Сторона набережной чуть южнее дома №24. Фасад с колоннами уходит вправо.",
+   "text": "Шанхайское отделение главного внешнеторгового банка Японии, здание 1924 года по проекту Palmer & Turner. После войны дом перешёл к китайским банкам, сейчас в нём Промышленно-коммерческий банк Китая (ICBC).",
+   "old": {
+    "src": "img/shanghai/yokohama-old.jpg",
+    "thumb": "img/shanghai/yokohama-t.jpg",
+    "year": "1927",
+    "w": 1046,
+    "h": 1400,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_10_-_Yokohama_Specie_Bank.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/yokohama-now.jpg",
+    "year": "2012",
+    "credit": "Ferox Seneca",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AOld_Yokohama_Bank-Bund.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "jardine",
+   "title": "Дом Jardine Matheson",
+   "title_zh": "怡和洋行大楼",
+   "old_name": "EWO Building",
+   "lat": 31.242138,
+   "lng": 121.486249,
+   "heading": 290,
+   "range": 160,
+   "stand": "Сторона набережной напротив дома №27, у перекрёстка с Пекин-дунлу.",
+   "text": "Контора торгового дома Jardine, Matheson & Co., одной из первых иностранных фирм в Шанхае; по-китайски компанию звали «Ихэ». Здание закончено в 1922 году, верхние этажи надстроены позже. Сейчас здесь рестораны и магазины «Дома Рузвельта».",
+   "old": {
+    "src": "img/shanghai/jardine-old.jpg",
+    "thumb": "img/shanghai/jardine-t.jpg",
+    "year": "1927",
+    "w": 1280,
+    "h": 968,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_13_-_Messrs_Jardine%2C_Matheson%2C_%26_Co.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/jardine-now.jpg",
+    "year": "2025",
+    "credit": "Suicasmo",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AJardine_Matheson_Building_Shanghai_20250501.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "glen",
+   "title": "Дом пароходства Glen Line",
+   "title_zh": "格林邮船大楼",
+   "old_name": "Glen Line Building",
+   "lat": 31.242378,
+   "lng": 121.485795,
+   "heading": 315,
+   "range": 160,
+   "stand": "Перекрёсток Бунда и Пекин-дунлу, сторона набережной. Смотреть на северо-запад, на угол здания с башенкой.",
+   "text": "Построен в 1922 году для британской пароходной компании Glen Line. После Второй мировой войны здесь размещалось консульство США, а с 1950-х десятилетиями работало Шанхайское народное радио.",
+   "old": {
+    "src": "img/shanghai/glen-old.jpg",
+    "thumb": "img/shanghai/glen-t.jpg",
+    "year": "1927",
+    "w": 1050,
+    "h": 1400,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_14_-_Glen_Line_Building.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/glen-now.jpg",
+    "year": "2022",
+    "credit": "钉钉",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGlen_Line_Building%2C_Shanghai.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "broadway",
+   "title": "«Бродвей-мэншнс»",
+   "title_zh": "上海大厦",
+   "old_name": "Broadway Mansions",
+   "lat": 31.24481,
+   "lng": 121.485626,
+   "heading": 350,
+   "range": 220,
+   "stand": "Южный въезд на мост Вайбайду со стороны Бунда. Смотреть на север через мост на ступенчатую башню.",
+   "text": "Жилой дом-отель в стиле ар-деко, построен в 1934 году и долго был одним из самых высоких зданий города. С 1951 года называется «Шанхайский особняк» (Shanghai Mansions). С его верхних этажей снимали классические панорамы Бунда.",
+   "old": {
+    "src": "img/shanghai/broadway-old.jpg",
+    "thumb": "img/shanghai/broadway-t.jpg",
+    "year": "1930-е",
+    "w": 1280,
+    "h": 924,
+    "credit": "открытка 1930-х, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABroadway_Mansions_in_the_1930s.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/broadway-now.jpg",
+    "year": "2012",
+    "credit": "HALUK COMERTEL",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_-The_bund._-_panoramio.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "waibaidu",
+   "title": "Мост Вайбайду",
+   "title_zh": "外白渡桥",
+   "old_name": "Garden Bridge",
+   "lat": 31.245973,
+   "lng": 121.485728,
+   "heading": 140,
+   "range": 220,
+   "stand": "Северный въезд на мост, у «Шанхайского особняка». Открытка снята сверху; с земли видны те же фермы моста и парк Хуанпу за ними.",
+   "text": "Стальной мост 1907 года через устье Сучжоухэ; считается первым цельностальным мостом в Китае. Иностранцы звали его Садовым: за ним виден Общественный сад, нынешний парк Хуанпу. В 2008 году мост сняли с опор, увезли на реставрацию и через год вернули на место.",
+   "old": {
+    "src": "img/shanghai/waibaidu-old.jpg",
+    "thumb": "img/shanghai/waibaidu-t.jpg",
+    "year": "1930-е",
+    "w": 1280,
+    "h": 777,
+    "credit": "открытка 1930-х, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AWaibaidu_Bridge_in_the_1930s.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/waibaidu-now.jpg",
+    "year": "2018",
+    "credit": "Bgelo777",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGarden_Bridge_in_Shanghai.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "bund1987",
+   "title": "Бунд с высоты, 1987",
+   "title_zh": "外滩",
+   "old_name": "The Bund",
+   "lat": 31.246058,
+   "lng": 121.485546,
+   "heading": 185,
+   "range": 400,
+   "stand": "Снято с верхних этажей «Шанхайского особняка». С улицы: северный въезд на мост Вайбайду, смотреть на юг вдоль Бунда.",
+   "text": "Вид на юг весной 1987 года. Вдоль Бунда деревья и неширокая дорога, над застройкой поднимаются только довоенные высотки. Справа внизу бывшее британское консульство.",
+   "old": {
+    "src": "img/shanghai/bund1987-old.jpg",
+    "thumb": "img/shanghai/bund1987-t.jpg",
+    "year": "1987",
+    "w": 908,
+    "h": 1400,
+    "credit": "Till Niermann",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_Bund_1987_%282%29.jpg"
+   },
+   "now": null
+  },
+  {
+   "id": "astor",
+   "title": "Отель «Астор-хаус»",
+   "title_zh": "浦江饭店",
+   "old_name": "Astor House Hotel",
+   "lat": 31.246017,
+   "lng": 121.486109,
+   "heading": 50,
+   "range": 160,
+   "stand": "Северный конец моста Вайбайду, угол Хуанпу-лу и Дамин-лу. Смотреть на северо-восток, на скруглённый угол здания.",
+   "text": "Один из первых западных отелей Шанхая; нынешнее здание закончено в 1911 году. Здесь останавливались Эйнштейн, Чаплин и Бертран Рассел. В декабре 1990 года в его зале открылась Шанхайская фондовая биржа, а теперь в здании Музей ценных бумаг Китая.",
+   "old": {
+    "src": "img/shanghai/astor-old.jpg",
+    "thumb": "img/shanghai/astor-t.jpg",
+    "year": "1927",
+    "w": 1280,
+    "h": 957,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_16_-_Astor_House_Hotel.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/astor-now.jpg",
+    "year": "2021",
+    "credit": "ScareCriterion12",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3A%E4%B8%8A%E6%B5%B7%E6%B5%A6%E6%B1%9F%E9%A5%AD%E5%BA%97%E6%97%A7%E5%9D%802021.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "suzhou1987",
+   "title": "Сучжоухэ с баржами",
+   "title_zh": "苏州河",
+   "old_name": "Soochow Creek",
+   "lat": 31.246231,
+   "lng": 121.485194,
+   "heading": 275,
+   "range": 400,
+   "stand": "Снято с верхних этажей «Шанхайского особняка». С улицы: набережная Сучжоухэ у моста Вайбайду, смотреть вверх по реке на запад, на башню почтамта.",
+   "text": "Весна 1987 года. Река забита грузовыми баржами: до 1990-х Сучжоухэ была рабочей транспортной артерией и главной сточной канавой города. Вдали башня почтамта. Очистку реки начали в 1998 году.",
+   "old": {
+    "src": "img/shanghai/suzhou1987-old.jpg",
+    "thumb": "img/shanghai/suzhou1987-t.jpg",
+    "year": "1987",
+    "w": 1280,
+    "h": 847,
+    "credit": "Till Niermann",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_Suzhou_Creek_1987.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/suzhou1987-now.jpg",
+    "year": "2013",
+    "credit": "KimonBerlin",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_2013-08-05_%289575113996%29.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "gpo",
+   "title": "Главный почтамт",
+   "title_zh": "上海邮政总局",
+   "old_name": "General Post Office",
+   "lat": 31.24521,
+   "lng": 121.48072,
+   "heading": 355,
+   "range": 220,
+   "stand": "Южный берег Сучжоухэ (Нань-Сучжоу-лу) чуть западнее моста Сычуань-лу. Смотреть через реку на север: колоннада вдоль воды, часовая башня справа.",
+   "text": "Почтамт на северном берегу Сучжоухэ построен в 1924 году. На часовой башне стоят две скульптурные группы, восстановленные после «культурной революции». Почта работает до сих пор, в части здания открыт Шанхайский почтовый музей.",
+   "old": {
+    "src": "img/shanghai/gpo-old.jpg",
+    "thumb": "img/shanghai/gpo-t.jpg",
+    "year": "1927",
+    "w": 1280,
+    "h": 1006,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_33_-_Chinese_Post_Office.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/gpo-now.jpg",
+    "year": "2016",
+    "credit": "Windmemories",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_Postal_Museum_in_May_2016.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "embankment",
+   "title": "Дом на набережной",
+   "title_zh": "河滨大楼",
+   "old_name": "Embankment Building",
+   "lat": 31.244645,
+   "lng": 121.480098,
+   "heading": 330,
+   "range": 220,
+   "stand": "Южный берег Сучжоухэ между мостами Хэнань-лу и Сычуань-лу. Смотреть через реку на северо-запад, на длинный изогнутый дом.",
+   "text": "Жилой дом Виктора Сассуна, 1935 год: изогнутый буквой S корпус длиной в квартал был тогда самым большим многоквартирным домом Шанхая. В 1938 году в нём устроили приёмный пункт для еврейских беженцев из Европы.",
+   "old": {
+    "src": "img/shanghai/embankment-old.jpg",
+    "thumb": "img/shanghai/embankment-t.jpg",
+    "year": "1994",
+    "w": 1280,
+    "h": 1018,
+    "credit": "Onedesign23",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AThe_Embankment_Apartments.jpg"
+   },
+   "now": null
+  },
+  {
+   "id": "trinity",
+   "title": "Собор Святой Троицы",
+   "title_zh": "圣三一堂",
+   "old_name": "Holy Trinity Cathedral",
+   "lat": 31.238852,
+   "lng": 121.481776,
+   "heading": null,
+   "range": 160,
+   "stand": "Угол Цзюцзян-лу и Цзянси-чжунлу. С какой стороны снят кадр 1927 года, установить не удалось: обойдите собор и найдите ракурс, где шпиль стоит справа от нефа.",
+   "text": "Англиканский собор 1869 года из красного кирпича, шанхайцы зовут его «Красной церковью». Проект заказали в Англии Джорджу Гилберту Скотту, шпиль пристроили в 1893 году. В «культурную революцию» шпиль снесли, восстановили его уже в XXI веке.",
+   "old": {
+    "src": "img/shanghai/trinity-old.jpg",
+    "thumb": "img/shanghai/trinity-t.jpg",
+    "year": "1927",
+    "w": 1280,
+    "h": 1002,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_18_-_Holy_Trinity_Cathedral.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/trinity-now.jpg",
+    "year": "2015",
+    "credit": "Fayhoo",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShengsanyi_Jidujiaotang.JPG",
+    "aligned": false
+   }
+  },
+  {
+   "id": "nanjing-road",
+   "title": "Нанкин-роуд, вид на запад",
+   "title_zh": "南京东路",
+   "old_name": "Nanking Road",
+   "lat": 31.2382,
+   "lng": 121.4765,
+   "heading": 251,
+   "range": 300,
+   "stand": "Пешеходная Нанкин-дунлу примерно у перекрёстка с Фуцзянь-лу, смотреть на запад. Точное место не установлено: кадр снят с верхнего этажа, ищите по башням универмагов вдали.",
+   "text": "Главная торговая улица Международного сеттльмента в середине 1920-х: трамваи, рикши, вывески на полотнищах. Вдали поднимаются башни больших универмагов. Сейчас эта часть улицы пешеходная.",
+   "old": {
+    "src": "img/shanghai/nanjing-road-old.jpg",
+    "thumb": "img/shanghai/nanjing-road-t.jpg",
+    "year": "1927",
+    "w": 1099,
+    "h": 1400,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_21_-_Nanking_Road_looking_west.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/nanjing-road-now.jpg",
+    "year": "2013",
+    "credit": "Gonzalo Pineda Zuniga",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANanjing_Road_%2810273706603%29.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "wingon",
+   "title": "Универмаг «Винг Он»",
+   "title_zh": "永安百货",
+   "old_name": "Wing On Co.",
+   "lat": 31.237259,
+   "lng": 121.473256,
+   "heading": 135,
+   "range": 160,
+   "stand": "Перекрёсток Нанкин-дунлу и Чжэцзян-чжунлу, северо-западный угол. Смотреть на юго-восток, на угловую башню универмага.",
+   "text": "Открыт в 1918 году напротив «Синсира» семьёй Го, тоже разбогатевшей в Австралии. Универмаги десятилетиями переманивали друг у друга покупателей садами на крыше, театрами и башнями. «Винг Он» работает в том же здании и сейчас.",
+   "old": {
+    "src": "img/shanghai/wingon-old.jpg",
+    "thumb": "img/shanghai/wingon-t.jpg",
+    "year": "1927",
+    "w": 844,
+    "h": 1400,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_24_-_Wing_On_Department_Store.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/wingon-now.jpg",
+    "year": "2013",
+    "credit": "Livelikerw",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AOld_Wing_On_Company_Shanghai.JPG",
+    "aligned": false
+   }
+  },
+  {
+   "id": "sincere",
+   "title": "Универмаг «Синсир»",
+   "title_zh": "先施公司",
+   "old_name": "Sincere Co.",
+   "lat": 31.237372,
+   "lng": 121.473637,
+   "heading": 300,
+   "range": 160,
+   "stand": "Перекрёсток Нанкин-дунлу и Чжэцзян-чжунлу, южная сторона улицы. Смотреть на северо-запад вдоль длинного фасада с галереей.",
+   "text": "Первый из «четырёх больших универмагов» Нанкин-роуд, открыт в 1917 году выходцем из Гуандуна, разбогатевшим в Австралии. Здесь ввели твёрдые цены и впервые в Шанхае поставили за прилавок продавщиц. Сейчас в здании Шанхайский дом моды и гостиница «Восточная Азия».",
+   "old": {
+    "src": "img/shanghai/sincere-old.jpg",
+    "thumb": "img/shanghai/sincere-t.jpg",
+    "year": "1927",
+    "w": 1280,
+    "h": 972,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_26_-_Sincere_Co.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/sincere-now.jpg",
+    "year": "2025",
+    "credit": "Suicasmo",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASincere_Department_Stores_%28Shanghai%29_20250501.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "sunsun",
+   "title": "Универмаг «Сунь Сунь»",
+   "title_zh": "新新公司",
+   "old_name": "Sun Sun Co.",
+   "lat": 31.237125,
+   "lng": 121.472572,
+   "heading": 300,
+   "range": 160,
+   "stand": "Пешеходная Нанкин-дунлу между Чжэцзян-лу и Гуйчжоу-лу, южная сторона. Смотреть на северо-запад вдоль фасада.",
+   "text": "Третий из «большой четвёрки», открыт в 1926 году. Первым в городе поставил кондиционеры, а на шестом этаже устроил радиостанцию в стеклянной студии, чтобы покупатели видели дикторов. С 1950-х здесь Первый продовольственный магазин.",
+   "old": {
+    "src": "img/shanghai/sunsun-old.jpg",
+    "thumb": "img/shanghai/sunsun-t.jpg",
+    "year": "1927",
+    "w": 1053,
+    "h": 1400,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_27_-_Sun_Sun_Co.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/sunsun-now.jpg",
+    "year": "2024",
+    "credit": "Chainwit.",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3A2024-Apr_Shanghai_East_Nanjing_Road_morning_03.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "muen",
+   "title": "Церковь Му-энь",
+   "title_zh": "沐恩堂",
+   "old_name": "Moore Memorial Church",
+   "lat": 31.23595,
+   "lng": 121.470222,
+   "heading": 128,
+   "range": 160,
+   "stand": "Сицзан-чжунлу, западная сторона улицы, у Народного парка. Смотреть на юго-восток через дорогу на кирпичную башню.",
+   "text": "Методистская церковь 1931 года, работа архитектора Ласло Худека. В «культурную революцию» в ней была школа; в 1979 году церковь одной из первых в Шанхае снова открылась для службы.",
+   "old": {
+    "src": "img/shanghai/muen-old.jpg",
+    "thumb": "img/shanghai/muen-t.jpg",
+    "year": "1994",
+    "w": 1111,
+    "h": 1400,
+    "credit": "Onedesign23",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMu%27en_Church.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/muen-now.jpg",
+    "year": "2010",
+    "credit": "·˙·ChinaUli2010·.·",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3A%C2%B7%CB%99%C2%B7ChinaUli2010%C2%B7.%C2%B7_Shanghai_-_panoramio_%2843%29.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "grand",
+   "title": "Кинотеатр «Гранд»",
+   "title_zh": "大光明电影院",
+   "old_name": "Grand Theatre",
+   "lat": 31.233723,
+   "lng": 121.466385,
+   "heading": 5,
+   "range": 160,
+   "stand": "Нанкин-силу, южная сторона улицы, у ограды Народного парка. Смотреть на север через дорогу.",
+   "text": "Ар-деко 1933 года по проекту Ласло Худека; в 1930-е его называли лучшим кинотеатром Дальнего Востока. Рядом стоит «Парк-отель» того же архитектора: с 1934 года он почти полвека оставался самым высоким зданием Шанхая.",
+   "old": {
+    "src": "img/shanghai/grand-old.jpg",
+    "thumb": "img/shanghai/grand-t.jpg",
+    "year": "1994",
+    "w": 1280,
+    "h": 1016,
+    "credit": "Onedesign23",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AThe_Grand_Theatre.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/grand-now.jpg",
+    "year": "2024",
+    "credit": "Shwangtianyuan",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGrand_Theatre-20240106.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "racecourse",
+   "title": "Скаковой клуб",
+   "title_zh": "跑马总会",
+   "old_name": "Shanghai Race Club",
+   "lat": 31.232932,
+   "lng": 121.465983,
+   "heading": 120,
+   "range": 160,
+   "stand": "Угол Нанкин-силу и Хуанпи-бэйлу. Смотреть на юго-восток. Построек со снимка уже нет, на их месте здание с часовой башней.",
+   "text": "Трибуны и контора ипподрома, вокруг которого вырос центр города. В 1934 году на этом месте построили новое здание клуба с часовой башней, оно стоит и сейчас. После 1949 года скачки запретили, поле превратили в Народный парк и Народную площадь, а в клубе теперь Шанхайский исторический музей.",
+   "old": {
+    "src": "img/shanghai/racecourse-old.jpg",
+    "thumb": "img/shanghai/racecourse-t.jpg",
+    "year": "1927",
+    "w": 1280,
+    "h": 963,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_23_-_Shanghai_Racecourse%2C_stands_and_administration.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/racecourse-now.jpg",
+    "year": "2015",
+    "credit": "Another Believer",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_%28December_10%2C_2015%29_-_078.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "square1992",
+   "title": "Народная площадь, 1992",
+   "title_zh": "人民广场",
+   "old_name": "People's Square",
+   "lat": 31.2295,
+   "lng": 121.4712,
+   "heading": 330,
+   "range": 300,
+   "stand": "Центр Народной площади. Точное место катка не установлено; смотреть на север-северо-запад, в сторону Нанкин-силу.",
+   "text": "Каток для роликов на Народной площади незадолго до её перестройки. В середине 1990-х здесь проложили первую линию метро, построили здание городского правительства и Шанхайский музей. До 1949 года на этом месте был ипподром.",
+   "old": {
+    "src": "img/shanghai/square1992-old.jpg",
+    "thumb": "img/shanghai/square1992-t.jpg",
+    "year": "1992",
+    "w": 1280,
+    "h": 838,
+    "credit": "Gary Stevens",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3A1992_Roller_Skaters_at_Peoples%27_Square%2C_1992_%283777130330%29.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/square1992-now.jpg",
+    "year": "2004",
+    "credit": "Robbie Sproule",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AP2130005_%281555780%29.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "greatworld",
+   "title": "«Большой мир»",
+   "title_zh": "大世界",
+   "old_name": "Great World",
+   "lat": 31.230174,
+   "lng": 121.473368,
+   "heading": 128,
+   "range": 160,
+   "stand": "Перекрёсток Сицзан-наньлу и Яньань-дунлу, северо-западный угол. Смотреть на юго-восток, на ярусную башню.",
+   "text": "Главный развлекательный центр старого Шанхая, открыт в 1917 году аптечным магнатом Хуан Чуцзю. Под одной крышей были театры, кривые зеркала, фокусники и кино; башня появилась при перестройке 1920-х. В 1930-е заведением владел глава Зелёной банды Хуан Цзиньжун.",
+   "old": {
+    "src": "img/shanghai/greatworld-old.jpg",
+    "thumb": "img/shanghai/greatworld-t.jpg",
+    "year": "1930-е",
+    "w": 1020,
+    "h": 1400,
+    "credit": "открытка 1930-х, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABuilding_Shanghai_01.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/greatworld-now.jpg",
+    "year": "2005",
+    "credit": "Baycrest",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGreat_World_Entertainment_Center.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "huxinting",
+   "title": "Чайный домик Хусиньтин",
+   "title_zh": "湖心亭",
+   "old_name": "Woo Sing Ding Tea House",
+   "lat": 31.228363,
+   "lng": 121.487295,
+   "heading": null,
+   "range": 160,
+   "stand": "Берег пруда перед входом в сад Юйюань, у начала моста Девяти поворотов. Чайный домик стоит посреди воды; с какого берега снят кадр 1927 года, установить не удалось.",
+   "text": "Павильон посреди пруда построили в XVIII веке торговцы тканями, с 1855 года в нём чайная, старейшая в Шанхае. К нему ведёт зигзагообразный мост Девяти поворотов: по поверью, злые духи ходят только по прямой.",
+   "old": {
+    "src": "img/shanghai/huxinting-old.jpg",
+    "thumb": "img/shanghai/huxinting-t.jpg",
+    "year": "1927",
+    "w": 1280,
+    "h": 968,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_32_-_Chinese_Tea_House_with_Nine-Turn_Bridge.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/huxinting-now.jpg",
+    "year": "2016",
+    "credit": "Anagoria",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3A2016-05-23_Shanghai_Yuyuan_Tourist_Mart_Panorama_anagoria.JPG",
+    "aligned": false
+   }
+  },
+  {
+   "id": "paramount",
+   "title": "«Парамаунт»",
+   "title_zh": "百乐门",
+   "old_name": "Paramount Ballroom",
+   "lat": 31.225518,
+   "lng": 121.439974,
+   "heading": 270,
+   "range": 160,
+   "stand": "Перекрёсток Юйюань-лу и Ваньханду-лу, восточная сторона. Смотреть на запад, на угловую башню.",
+   "text": "Танцевальный зал 1933 года с пружинящим паркетом, символ ночного Шанхая 1930-х. После 1949 года здесь был кинотеатр «Хунду». Танцы в здание вернулись в 2000-е.",
+   "old": {
+    "src": "img/shanghai/paramount-old.jpg",
+    "thumb": "img/shanghai/paramount-t.jpg",
+    "year": "1994",
+    "w": 1112,
+    "h": 1400,
+    "credit": "Onedesign23",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AParamount-%E7%99%BE%E6%A8%82%E9%96%80_Theatre.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/paramount-now.jpg",
+    "year": "2010",
+    "credit": "Weixi Zeng",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3A%E7%99%BE%E4%B9%90%E9%97%A8_-_panoramio.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "marble",
+   "title": "Мраморный дворец",
+   "title_zh": "中国福利会少年宫",
+   "old_name": "Marble Hall",
+   "lat": 31.222335,
+   "lng": 121.43911,
+   "heading": 0,
+   "range": 160,
+   "stand": "Яньань-силу, 64. Снимок сделан с лужайки перед южным фасадом. Вход на территорию ограничен: узнайте на месте, пускают ли посетителей.",
+   "text": "Особняк семьи Кадури, 1924 год: на отделку ушло столько итальянского мрамора, что дом прозвали Мраморным дворцом. С 1953 года здесь Дворец пионеров, основанный Сун Цинлин.",
+   "old": {
+    "src": "img/shanghai/marble-old.jpg",
+    "thumb": "img/shanghai/marble-t.jpg",
+    "year": "1994",
+    "w": 1280,
+    "h": 1017,
+    "credit": "Onedesign23",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMarble_House_1994.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/marble-now.jpg",
+    "year": "2024",
+    "credit": "ScareCriterion12",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File%3A%E4%B8%8A%E6%B5%B7%E4%B8%AD%E5%9B%BD%E7%A6%8F%E5%88%A9%E4%BC%9A%E5%B0%91%E5%B9%B4%E5%AE%AB2024.5.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "nicholas",
+   "title": "Свято-Николаевский храм",
+   "title_zh": "圣尼古拉斯教堂",
+   "old_name": "St. Nicholas Russian Orthodox Church",
+   "lat": 31.218745,
+   "lng": 121.461531,
+   "heading": null,
+   "range": 160,
+   "stand": "Гаолань-лу, 16, недалеко от парка Фусин. Встаньте на улице перед главным фасадом.",
+   "text": "Построен русскими эмигрантами в 1934 году в память о Николае II. После 1949 года здание занимали конторы и склад; по городской легенде, от сноса в «культурную революцию» его спас портрет Мао на фасаде. В 1990-е и 2000-е внутри работали рестораны.",
+   "old": {
+    "src": "img/shanghai/nicholas-old.jpg",
+    "thumb": "img/shanghai/nicholas-t.jpg",
+    "year": "1995",
+    "w": 1106,
+    "h": 1400,
+    "credit": "Paul Pak-hing Lee",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASt._Nicholas%2C_The_Russian_Orthodox_Military_Church.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/nicholas-now.jpg",
+    "year": "2021",
+    "credit": "Anj001",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASaint_Nicholas%27_Church%2C_Shanghai_20210131.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "church",
+   "title": "Международная церковь",
+   "title_zh": "国际礼拜堂",
+   "old_name": "Community Church",
+   "lat": 31.208339,
+   "lng": 121.443244,
+   "heading": 115,
+   "range": 160,
+   "stand": "Хэншань-лу, 53, противоположная сторона улицы. Смотреть на юго-восток, на фасад с большим стрельчатым окном.",
+   "text": "Построена в 1925 году для американской общины на авеню Петен, нынешней Хэншань-лу. Самая большая протестантская церковь Шанхая; службы идут и сейчас.",
+   "old": {
+    "src": "img/shanghai/church-old.jpg",
+    "thumb": "img/shanghai/church-t.jpg",
+    "year": "1927",
+    "w": 1280,
+    "h": 959,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_31_-_American_Community_Church_on_Petain_Avenue.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/church-now.jpg",
+    "year": "2017",
+    "credit": "Fayhoo",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACommunity_Church%2C_Shanghai.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "zikawei",
+   "title": "Обсерватория Цзыкавэй",
+   "title_zh": "徐家汇观象台",
+   "old_name": "Observatoire de Zi-Ka-Wei",
+   "lat": 31.193175,
+   "lng": 121.432532,
+   "heading": null,
+   "range": 160,
+   "stand": "Пуси-лу, 166, рядом с собором Сюйцзяхуэй. Место на карте указано по улице, точка съёмки не установлена: встаньте перед главным фасадом с башней.",
+   "text": "Метеорологическую обсерваторию основали французские иезуиты в 1870-е; это здание построено около 1900 года. Отсюда предупреждали о тайфунах всё побережье, сигналы для судов поднимали на башне в начале Бунда. Сейчас здесь Шанхайский метеорологический музей.",
+   "old": {
+    "src": "img/shanghai/zikawei-old.jpg",
+    "thumb": "img/shanghai/zikawei-t.jpg",
+    "year": "около 1925",
+    "w": 1280,
+    "h": 859,
+    "credit": "обсерватория Цзыкавэй",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AL%27Observatoire_de_Zi-Ka-Wei.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/zikawei-now.jpg",
+    "year": "2013",
+    "credit": "Fayhoo",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AXujiahui_Guanxiangtai_Jiuzhi.jpg",
+    "aligned": false
+   }
+  },
+  {
+   "id": "longhua",
+   "title": "Пагода Лунхуа",
+   "title_zh": "龙华塔",
+   "old_name": "Lunghwa Pagoda",
+   "lat": 31.176068,
+   "lng": 121.447345,
+   "heading": 180,
+   "range": 160,
+   "stand": "Площадь между воротами монастыря Лунхуа и пагодой. Смотреть на юг. Пагода восьмигранная и выглядит одинаково со всех сторон; ракурс снимка 1927 года не установлен.",
+   "text": "Семиярусная пагода высотой около 40 метров; нынешняя кирпично-деревянная постройка относится к 977 году. Веками это было самое высокое сооружение в окрестностях Шанхая. Рядом монастырь Лунхуа, самый большой в городе.",
+   "old": {
+    "src": "img/shanghai/longhua-old.jpg",
+    "thumb": "img/shanghai/longhua-t.jpg",
+    "year": "1927",
+    "w": 1054,
+    "h": 1400,
+    "credit": "«Shanghai of To-day», 1927, автор неизвестен",
+    "license": "общественное достояние",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShanghai_of_Today%2C_Plate_35_-_Longhua_Pagoda.jpg"
+   },
+   "now": {
+    "src": "img/shanghai/longhua-now.jpg",
+    "year": "2019",
+    "credit": "Siyuwj",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ALonghua_Pagoda%2C_2019-10-19_01.jpg",
+    "aligned": false
+   }
+  }
+ ],
+ "routes": [
+  {
+   "id": "bund",
+   "title": "Бунд от первого дома до моста",
+   "desc": "Вся парадная набережная с юга на север: банки, клубы и отели 1900-1930-х, виды на Пудун и мост Вайбайду в конце.",
+   "stops": [
+    "war-memorial",
+    "asiatic",
+    "kfc1992",
+    "shanghai-club",
+    "bund1992",
+    "bund-north",
+    "customs-1928",
+    "hsbc",
+    "pudong1996",
+    "russo",
+    "ncdn",
+    "palace",
+    "peace",
+    "pudong1980",
+    "yokohama",
+    "jardine",
+    "glen",
+    "broadway"
+   ],
+   "length": "2 км",
+   "time": "2 ч"
+  },
+  {
+   "id": "creek",
+   "title": "Устье Сучжоухэ",
+   "desc": "Короткая прогулка от моста Вайбайду вверх по реке: отель, где открылась биржа, почтамт и самый большой довоенный жилой дом.",
+   "stops": [
+    "broadway",
+    "waibaidu",
+    "bund1987",
+    "astor",
+    "suzhou1987",
+    "gpo",
+    "embankment"
+   ],
+   "length": "1 км",
+   "time": "1 ч"
+  },
+  {
+   "id": "nanjing",
+   "title": "Нанкин-роуд и Народная площадь",
+   "desc": "От Красной церкви по пешеходной улице мимо больших универмагов к бывшему ипподрому и «Большому миру».",
+   "stops": [
+    "trinity",
+    "nanjing-road",
+    "wingon",
+    "sincere",
+    "sunsun",
+    "muen",
+    "grand",
+    "racecourse",
+    "square1992",
+    "greatworld"
+   ],
+   "length": "3,5 км",
+   "time": "1,5 ч"
+  }
+ ]
+}

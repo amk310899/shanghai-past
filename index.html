@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Шанхай. Взгляд в прошлое</title>
+<meta name="description" content="Карта Шанхая с историческими фотографиями: где встать и куда смотреть, чтобы сравнить прошлое с настоящим.">
+<meta name="theme-color" content="#0f1c24">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="bar">
+  <h1 class="brand">Шанхай <span class="brand-sub">взгляд в прошлое</span></h1>
+  <nav class="tabs" aria-label="Разделы">
+    <button class="tab is-on" data-view="list">Места</button>
+    <button class="tab" data-view="routes">Маршруты</button>
+    <button class="tab" data-view="mine">Мои фото</button>
+  </nav>
+</header>
+
+<main class="stage">
+  <div id="map" aria-label="Карта"></div>
+
+  <div class="mapctl">
+    <button id="btnLocate" class="ctl" title="Показать, где я">Я здесь</button>
+    <button id="btnLayers" class="ctl" title="Настройки карты">Карта</button>
+    <div id="layerMenu" class="menu" hidden>
+      <p class="menu-h">Подложка</p>
+      <label><input type="radio" name="base" value="osm"> Обычная (OSM)</label>
+      <label><input type="radio" name="base" value="amap"> Китайская (Amap), работает без VPN</label>
+      <p class="menu-h">Тон</p>
+      <label><input type="radio" name="tone" value="dark"> Тёмная</label>
+      <label><input type="radio" name="tone" value="light"> Светлая, для улицы</label>
+    </div>
+  </div>
+
+  <aside id="panel" class="panel">
+    <button id="grip" class="grip" aria-label="Развернуть или свернуть панель"><span></span></button>
+    <div id="view" class="view"></div>
+  </aside>
+</main>
+
+<div id="modal" class="modal" hidden></div>
+<div id="toast" class="toast" hidden></div>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="js/coords.js"></script>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

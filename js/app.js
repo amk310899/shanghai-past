@@ -84,7 +84,7 @@
     pins = {};
     S.points.forEach(function (p) {
       pins[p.id] = L.marker(P(p.lat, p.lng), { icon: pinIcon(p), title: p.title, keyboard: true })
-        .addTo(map).on('click', function () { openPoint(p.id); });
+        .addTo(map).on('click', function () { pick(p.id); });
     });
     userPins.forEach(function (m) { map.removeLayer(m); });
     userPins = S.items.filter(function (i) { return i.kind === 'point' && i.lat != null; }).map(function (i) {
@@ -184,13 +184,41 @@
   /* ---------- Панель ---------- */
   function setView(v, keep) {
     S.view = v;
-    document.querySelectorAll('.tab').forEach(function (t) { t.classList.toggle('is-on', t.dataset.view === (v === 'point' ? 'list' : v)); });
     if (v !== 'point' && !keep) { var old = S.sel; S.sel = null; if (old) refreshPin(old); drawCone(); if (location.hash) history.replaceState(null, '', location.pathname + location.search); }
     if (v !== 'routes' && S.route && v !== 'point') { S.route = null; drawRoute(); }
     render();
     view.scrollTop = 0;
+    syncTabs(); drawPeek();
   }
-  function sheet(open) { document.body.classList.toggle('sheet-open', open); }
+  /* На телефоне карта и панель с информацией занимают экран по очереди */
+  function isMobile() { return window.matchMedia('(max-width: 899px)').matches; }
+  function sheet(open) { document.body.classList.toggle('sheet-open', open); syncTabs(); drawPeek(); }
+  function syncTabs() {
+    var onMap = isMobile() && !document.body.classList.contains('sheet-open');
+    var cur = S.view === 'point' ? (S.route ? 'routes' : 'list') : S.view;
+    document.querySelectorAll('.tab').forEach(function (t) {
+      t.classList.toggle('is-on', 'screen' in t.dataset ? onMap : (!onMap && t.dataset.view === cur));
+    });
+  }
+  /* Короткая плашка выбранного места поверх карты */
+  function drawPeek() {
+    var el = $('#peek'), p = S.byId[S.sel];
+    if (!p || !isMobile() || document.body.classList.contains('sheet-open')) { el.hidden = true; return; }
+    el.innerHTML = '<button class="peek-btn" data-card>' +
+      '<img alt="" src="' + esc(p.old.thumb || p.old.src) + '">' +
+      '<span class="peek-main"><span class="peek-t">' + esc(p.title) + '</span>' +
+      '<span class="peek-s">' + esc(p.old.year) + (S.me ? ', ' + fmtDist(Geo.dist([S.me.lat, S.me.lng], [p.lat, p.lng])) : '') + '</span></span>' +
+      '<span class="peek-go">Фото и история</span></button>';
+    el.hidden = false;
+  }
+  function pick(id) {
+    if (!isMobile()) return openPoint(id);
+    var old = S.sel; S.sel = id; S.view = 'point';
+    if (old) refreshPin(old); refreshPin(id); drawCone();
+    history.replaceState(null, '', '#p=' + encodeURIComponent(id));
+    render(); view.scrollTop = 0; sheet(false);
+    map.setView(P(S.byId[id].lat, S.byId[id].lng), Math.max(map.getZoom(), 16), { animate: true });
+  }
   function render() {
     if (S.view === 'point') return renderPoint();
     if (S.view === 'routes') return renderRoutes();
@@ -318,6 +346,7 @@
     view.innerHTML = '<button class="back" data-route="">Все маршруты</button>' +
       '<h2 class="card-t">' + esc(r.title) + '</h2><p class="card-s">' + r.stops.length + ' точек, ' + esc(r.length) + ', ' + esc(r.time) + '</p>' +
       '<p class="story">' + esc(r.desc) + '</p>' +
+      '<div class="acts only-mobile"><button class="btn" data-screen>Показать маршрут на карте</button></div>' +
       '<ol class="rows">' + r.stops.map(function (id, i) { return S.byId[id] ? rowHtml(S.byId[id], i + 1) : ''; }).join('') + '</ol>' +
       '<p class="fine">Линия на карте показывает порядок обхода, а не точный путь по улицам.</p>';
   }
@@ -478,24 +507,20 @@
     var old = S.sel; S.sel = id; S.view = 'point';
     if (old) refreshPin(old); refreshPin(id); drawCone();
     history.replaceState(null, '', '#p=' + encodeURIComponent(id));
-    document.querySelectorAll('.tab').forEach(function (t) { t.classList.toggle('is-on', t.dataset.view === (S.route ? 'routes' : 'list')); });
     render(); view.scrollTop = 0; sheet(true);
     if (!noPan) focusPoint(p);
   }
   function focusPoint(p) {
-    var mobile = window.matchMedia('(max-width: 899px)').matches;
-    var z = Math.max(map.getZoom(), 17), ll = L.latLng(P(p.lat, p.lng));
-    if (mobile) { /* точка должна оказаться в видимой части карты над панелью */
-      var pt = map.project(ll, z); pt.y += map.getSize().y * 0.35; ll = map.unproject(pt, z);
-    }
-    map.setView(ll, z, { animate: true });
+    map.setView(P(p.lat, p.lng), Math.max(map.getZoom(), 17), { animate: true });
   }
 
   document.addEventListener('click', function (e) {
-    var t = e.target.closest('[data-view],[data-open],[data-back],[data-mode],[data-src],[data-show],[data-compass],[data-seen],[data-route],[data-del],[data-export],[data-newpoint]');
+    var t = e.target.closest('[data-screen],[data-card],[data-view],[data-open],[data-back],[data-mode],[data-src],[data-show],[data-compass],[data-seen],[data-route],[data-del],[data-export],[data-newpoint]');
     if (!t) return;
     var d = t.dataset, p = S.byId[S.sel];
-    if ('view' in d) { setView(d.view); sheet(true); }
+    if ('screen' in d) sheet(false);
+    else if ('card' in d) sheet(true);
+    else if ('view' in d) { setView(d.view); sheet(true); }
     else if ('open' in d) openPoint(d.open);
     else if ('back' in d) setView(S.route ? 'routes' : 'list', false);
     else if ('mode' in d) { S.mode[p.id] = d.mode; render(); }
@@ -507,7 +532,7 @@
       Store.set('visited', S.visited); refreshPin(p.id); render();
     }
     else if ('route' in d) {
-      S.route = d.route || null; drawRoute(); render(); view.scrollTop = 0;
+      S.route = d.route || null; drawRoute(); render(); view.scrollTop = 0; syncTabs();
       var r = S.route && S.routes.filter(function (x) { return x.id === S.route; })[0];
       if (r) map.fitBounds(L.latLngBounds(r.stops.map(function (id) { var q = S.byId[id]; return P(q.lat, q.lng); })).pad(0.25));
     }
@@ -527,7 +552,7 @@
   });
   $('#btnLocate').addEventListener('click', function () { locate(true); });
   $('#btnLayers').addEventListener('click', function () { var m = $('#layerMenu'); m.hidden = !m.hidden; });
-  $('#grip').addEventListener('click', function () { sheet(!document.body.classList.contains('sheet-open')); });
+  window.addEventListener('resize', function () { syncTabs(); drawPeek(); });
   window.addEventListener('keydown', function (e) { if (e.key === 'Escape') { if (!$('#modal').hidden) closeModal(); else $('#layerMenu').hidden = true; } });
 
   /* ---------- Запуск ---------- */
@@ -536,7 +561,7 @@
     d.points.forEach(function (p) { S.byId[p.id] = p; });
     return reloadItems();
   }).then(function () {
-    initMap(); render();
+    initMap(); render(); syncTabs();
     var m = /^#p=(.+)$/.exec(location.hash);
     if (m && S.byId[decodeURIComponent(m[1])]) openPoint(decodeURIComponent(m[1]));
   }).catch(function () {

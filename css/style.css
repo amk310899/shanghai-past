@@ -75,7 +75,6 @@ body[data-tone="light"] .leaflet-tile-pane { filter: saturate(.55) sepia(.12); }
 /* Панель */
 .panel { position: absolute; z-index: 1100; background: var(--ink); display: flex; flex-direction: column; }
 .view { overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 16px 18px 40px; flex: 1; }
-.grip { display: none; }
 
 @media (min-width: 900px) {
   .panel { left: 0; top: 0; bottom: 0; width: var(--panel-w); border-right: 1px solid var(--line); }
@@ -87,15 +86,25 @@ body[data-tone="light"] .leaflet-tile-pane { filter: saturate(.55) sepia(.12); }
   .brand { font-size: 22px; }
   .brand-sub { font-size: 15px; }
   .tabs { margin: 0; }
-  .tab { flex: 1; padding: 7px 4px; }
-  .panel { left: 0; right: 0; bottom: 0; height: 70%; border-top: 1px solid var(--line); border-radius: 14px 14px 0 0; transform: translateY(calc(100% - 132px)); transition: transform .28s ease; }
-  body.sheet-open .panel { transform: none; }
-  .grip { display: block; width: 100%; background: none; border: 0; padding: 9px 0 5px; }
-  .grip span { display: block; width: 44px; height: 4px; border-radius: 2px; background: var(--line); margin: 0 auto; }
-  .view { padding-top: 6px; }
+  .tab { flex: 1; padding: 7px 2px; font-size: 15px; }
+  /* карта и информация занимают экран по очереди */
+  .panel { inset: 0; display: none; }
+  body.sheet-open .panel { display: flex; }
+  body.sheet-open .mapctl { display: none; }
+  .view { padding-top: 14px; }
   .mapctl { top: 8px; }
+  .leaflet-control-zoom { display: none; }
 }
-@media (prefers-reduced-motion: reduce) { .panel { transition: none; } }
+@media (min-width: 900px) { .tab-map, .only-mobile, .peek { display: none !important; } }
+
+.peek { position: absolute; left: 10px; right: 10px; bottom: 26px; z-index: 1000; }
+.peek-btn { width: 100%; display: flex; align-items: center; gap: 12px; text-align: left; padding: 8px; background: var(--ink); border: 1px solid var(--then); border-radius: 6px; box-shadow: 0 6px 24px rgba(0, 0, 0, .5); }
+.peek-btn img { width: 84px; height: 63px; object-fit: cover; flex: none; }
+.peek-main { flex: 1; min-width: 0; }
+.peek-t { display: block; font-weight: 600; line-height: 1.25; }
+.peek-s { display: block; color: var(--muted); font-size: 14px; }
+.peek-go { flex: none; max-width: 76px; text-align: center; font-size: 13px; line-height: 1.2; color: var(--ink); background: var(--then); padding: 6px 8px; border-radius: 4px; font-weight: 600; }
+
 
 /* Список */
 .intro p { margin: 0 0 8px; max-width: 60ch; }

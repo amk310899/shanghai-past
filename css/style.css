@@ -215,3 +215,22 @@ body[data-tone="light"] .leaflet-tile-pane { filter: saturate(.55) sepia(.12); }
 .rng input { width: 100%; accent-color: var(--then); }
 
 .toast { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); z-index: 3000; max-width: min(92vw, 520px); background: var(--paper); color: var(--ink); padding: 10px 16px; border-radius: 4px; box-shadow: 0 6px 24px rgba(0, 0, 0, .45); text-align: center; }
+
+/* Метки при отдалении: маленькие точки без клина, чтобы не слипались */
+.z-low .pin b { inset: 12px; border-width: 1px; }
+.z-low .pin i { display: none; }
+.z-low .pin.is-sel b { inset: 8px; }
+
+.seg-filter { margin: 4px 0 2px; }
+.offline { margin-top: 22px; }
+.offline .fine { margin-top: 8px; }
+
+/* Фото во весь экран */
+body.is-full .bar, body.is-full .mapctl { display: none; }
+.cmp.is-full, .side.is-full, .solo.is-full { position: fixed; inset: 0; z-index: 2500; width: 100vw; height: 100vh; height: 100dvh; aspect-ratio: auto !important; background: #000; margin: 0; }
+.cmp.is-full img, .solo.is-full img { object-fit: contain; }
+.side.is-full { display: grid; grid-auto-flow: row; grid-auto-rows: 1fr; gap: 2px; overflow: hidden; }
+.side.is-full figure { min-height: 0; }
+.side.is-full img { width: 100%; height: 100%; object-fit: contain; }
+@media (orientation: landscape) { .side.is-full { grid-auto-flow: column; grid-auto-columns: 1fr; } }
+.unfull { position: fixed; top: 10px; right: 10px; z-index: 2600; background: rgba(15, 28, 36, .85); color: var(--paper); border: 1px solid var(--line); border-radius: 4px; padding: 8px 14px; }

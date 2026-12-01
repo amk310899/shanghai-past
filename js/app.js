@@ -8,7 +8,7 @@
     view: 'list', sel: null, route: null,
     me: null, heading: null, compassOn: false,
     base: Store.get('base', null), tone: Store.get('tone', 'dark'),
-    visited: Store.get('visited', {}), items: [], mode: {}
+    visited: Store.get('visited', {}), items: [], mode: {}, filter: 'all'
   };
   var map, tiles, pins = {}, cone, meMark, routeLine, userPins = [];
   var $ = function (q, el) { return (el || document).querySelector(q); };
@@ -42,6 +42,8 @@
     setBase(S.base || 'osm', true);
     setTone(S.tone);
     map.on('click', function () { $('#layerMenu').hidden = true; });
+    var zc = function () { $('#map').classList.toggle('z-low', map.getZoom() < 15); };
+    map.on('zoomend', zc); zc();
     if (!S.base) probeOsm();
   }
   /* Если обычная карта не грузится (типичная ситуация в Китае без VPN), переключаемся на китайскую */
@@ -220,6 +222,7 @@
     map.setView(P(S.byId[id].lat, S.byId[id].lng), Math.max(map.getZoom(), 16), { animate: true });
   }
   function render() {
+    if (document.body.classList.contains('is-full')) fullscreen(false);
     if (S.view === 'point') return renderPoint();
     if (S.view === 'routes') return renderRoutes();
     if (S.view === 'mine') return renderMine();
@@ -237,7 +240,9 @@
       (d ? '<span class="row-d">' + d + '</span>' : '') + '</span></button></li>';
   }
   function renderList() {
-    var pts = S.points.slice();
+    var F = { all: function () { return true; }, old: function (p) { return p.era !== 'new'; }, 'new': function (p) { return p.era === 'new'; }, todo: function (p) { return !S.visited[p.id]; } };
+    var pts = S.points.filter(F[S.filter] || F.all);
+    var chip = function (k, t) { return '<button data-filter="' + k + '" class="' + (S.filter === k ? 'is-on' : '') + '">' + t + '</button>'; };
     if (S.me) pts.sort(function (a, b) { return Geo.dist([S.me.lat, S.me.lng], [a.lat, a.lng]) - Geo.dist([S.me.lat, S.me.lng], [b.lat, b.lng]); });
     var seen = S.points.filter(function (p) { return S.visited[p.id]; }).length;
     view.innerHTML =
@@ -245,9 +250,12 @@
       'У каждой точки указано, где встать и куда смотреть.</p>' +
       '<p class="count">' + S.points.length + ' мест' + (seen ? ', посещено ' + seen : '') +
       (S.me ? ', ближайшие сверху' : '') + '</p></div>' +
-      '<ul class="rows">' + pts.map(function (p) { return rowHtml(p); }).join('') + '</ul>' +
+      '<div class="seg seg-filter">' + chip('all', 'Все') + chip('old', 'До 1949') + chip('new', '1980–90-е') + chip('todo', 'Где не был') + '</div>' +
+      (pts.length ? '<ul class="rows">' + pts.map(function (p) { return rowHtml(p); }).join('') + '</ul>' : '<p class="empty">Вы побывали везде. Снимите фильтр, чтобы увидеть все места.</p>') +
+      '<div class="offline" id="offline"></div>' +
       '<p class="fine">Фотографии взяты из открытых архивов, источник и лицензия указаны в каждой карточке. ' +
       'Точки съёмки определены по снимкам и могут расходиться с реальными на десятки метров.</p>';
+    drawOffline();
   }
 
   function cmpHtml(p, now, mode) {
@@ -296,6 +304,7 @@
         '<button data-mode="side" class="' + (mode === 'side' ? 'is-on' : '') + '">Рядом</button>' +
         (mine.length && p.now ? '<span class="seg-gap"></span><button data-src="base" class="' + (src === 'base' ? 'is-on' : '') + '">Из базы</button>' +
           '<button data-src="mine" class="' + (src === 'mine' ? 'is-on' : '') + '">Моё</button>' : '') + '</div>' : '') +
+      '<div class="seg"><button data-full>Во весь экран</button><button data-share>Поделиться местом</button></div>' +
       (now && !now.aligned && mode === 'slide' ? '<p class="hint">Современный снимок сделан с другого ракурса, под ползунком совпадёт только примерно.</p>' : '') +
 
       '<section class="where">' +
@@ -501,6 +510,52 @@
   }
   function reloadItems() { return Store.all().then(function (a) { S.items = a; }); }
 
+  /* Фото во весь экран: тот же ползунок или пара снимков, но на всю ширину и высоту */
+  function fullscreen(on) {
+    var box = $('.cmp') || $('.side') || $('.solo'); if (!box) return;
+    document.body.classList.toggle('is-full', on);
+    box.classList.toggle('is-full', on);
+    var x = $('#unfull'); if (x) x.remove();
+    if (on) { x = document.createElement('button'); x.id = 'unfull'; x.className = 'unfull'; x.dataset.unfull = ''; x.textContent = 'Закрыть'; document.body.appendChild(x); }
+  }
+  function sharePlace(p) {
+    var url = location.origin + location.pathname + '#p=' + encodeURIComponent(p.id);
+    if (navigator.share) navigator.share({ title: p.title + ': Шанхай тогда и сейчас', url: url }).catch(function () {});
+    else if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { toast('Ссылка скопирована'); }, function () { toast(url); });
+    else toast(url);
+  }
+
+  /* Работа без сети: все фото складываются в память браузера */
+  function drawOffline() {
+    var el = $('#offline'); if (!el) return;
+    if (!('caches' in window) || !('serviceWorker' in navigator)) { el.innerHTML = ''; return; }
+    var st = Store.get('offline', null);
+    el.innerHTML = st === S.points.length
+      ? '<p class="fine">Фото сохранены на устройстве: карточки откроются и без сети. Сама карта без сети не подгружается.</p>'
+      : '<button class="btn" data-offline>Сохранить фото для работы без сети (около 20 МБ)</button>' +
+        '<p class="fine">Пригодится на месте при плохой связи. Лучше делать по Wi-Fi.</p>';
+  }
+  function saveOffline() {
+    var urls = [];
+    S.points.forEach(function (p) { urls.push(p.old.src); if (p.old.thumb) urls.push(p.old.thumb); if (p.now) urls.push(p.now.src); });
+    var el = $('#offline'), done = 0, failed = 0;
+    caches.open('sp-img-v1').then(function (c) {
+      var next = function () {
+        if (!urls.length) {
+          if (!failed) Store.set('offline', S.points.length);
+          toast(failed ? 'Не удалось сохранить ' + failed + ' фото, попробуйте ещё раз' : 'Все фото сохранены на устройстве');
+          return drawOffline();
+        }
+        var u = urls.shift();
+        return c.match(u).then(function (hit) { return hit || fetch(u).then(function (r) { if (!r.ok) throw 0; return c.put(u, r); }); })
+          .then(function () { done++; }, function () { failed++; })
+          .then(function () { if (el) el.innerHTML = '<p class="fine">Сохраняю фото: ' + done + ' из ' + (done + urls.length + failed) + '</p>'; return next(); });
+      };
+      return next();
+    }).catch(function () { toast('Браузер не дал сохранить фото'); });
+  }
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) navigator.serviceWorker.register('sw.js').catch(function () {});
+
   /* ---------- Действия ---------- */
   function openPoint(id, noPan) {
     var p = S.byId[id]; if (!p) return;
@@ -515,10 +570,15 @@
   }
 
   document.addEventListener('click', function (e) {
-    var t = e.target.closest('[data-screen],[data-card],[data-view],[data-open],[data-back],[data-mode],[data-src],[data-show],[data-compass],[data-seen],[data-route],[data-del],[data-export],[data-newpoint]');
+    var t = e.target.closest('[data-filter],[data-full],[data-unfull],[data-share],[data-offline],[data-screen],[data-card],[data-view],[data-open],[data-back],[data-mode],[data-src],[data-show],[data-compass],[data-seen],[data-route],[data-del],[data-export],[data-newpoint]');
     if (!t) return;
     var d = t.dataset, p = S.byId[S.sel];
-    if ('screen' in d) sheet(false);
+    if ('filter' in d) { S.filter = d.filter; render(); }
+    else if ('full' in d) fullscreen(true);
+    else if ('unfull' in d) fullscreen(false);
+    else if ('share' in d) sharePlace(p);
+    else if ('offline' in d) saveOffline();
+    else if ('screen' in d) sheet(false);
     else if ('card' in d) sheet(true);
     else if ('view' in d) { setView(d.view); sheet(true); }
     else if ('open' in d) openPoint(d.open);
@@ -553,7 +613,7 @@
   $('#btnLocate').addEventListener('click', function () { locate(true); });
   $('#btnLayers').addEventListener('click', function () { var m = $('#layerMenu'); m.hidden = !m.hidden; });
   window.addEventListener('resize', function () { syncTabs(); drawPeek(); });
-  window.addEventListener('keydown', function (e) { if (e.key === 'Escape') { if (!$('#modal').hidden) closeModal(); else $('#layerMenu').hidden = true; } });
+  window.addEventListener('keydown', function (e) { if (e.key === 'Escape') { if (document.body.classList.contains('is-full')) fullscreen(false); else if (!$('#modal').hidden) closeModal(); else $('#layerMenu').hidden = true; } });
 
   /* ---------- Запуск ---------- */
   fetch('data/shanghai.json').then(function (r) { return r.json(); }).then(function (d) {
